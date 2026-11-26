@@ -1,0 +1,6 @@
+{
+  "name": "Internship & Job Application Tracker",
+  "description": "Track job and internship applications, prevent duplicates, monitor response times, detect red flags, and match postings against your resume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
