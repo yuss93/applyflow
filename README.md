@@ -1,4 +1,6 @@
-# Internship & Job Application Tracker
+# ApplyFlow — AI Job Application Tracker & Resume Tailor
+
+**Live Demo:** [https://YOUR-NEW-URL.ai.studio](https://YOUR-NEW-URL.ai.studio)
 
 A full-stack, local-first web application for discovering tech roles, tracking internship and full-time applications, catching duplicate submissions and red flags, and generating tailored 1-page PDF resumes matched against your profile.
 
@@ -12,7 +14,7 @@ A full-stack, local-first web application for discovering tech roles, tracking i
 
 ### Zero-Quota Live Job Discovery (`Find Jobs`)
 - **Free Public Job Feeds**: Queries The Muse (pages 1–2 with city normalization and automatic level-free fallback), 30-minute cached **SimplifyJobs** New Grad and Summer 2027 Internship feeds, Remotive, and Jobicy—without using any AI API quota.
-- **Adaptive Profile Auto-Fill**: Automatically detects your experience level (`Internship`, `Entry / New Grad`, `Mid-Level`, `Senior+`), cleans your target role title, strips ZIP codes, and normalizes neighborhoods/boroughs into searchable metro locations (e.g., `Astoria, NY 11102` → `New York, NY`).
+- **Adaptive Profile Auto-Fill**: Automatically detects your experience level (`Internship`, `Entry / New Grad`, `Mid-Level`, `Senior+`), cleans your target role title, strips ZIP codes, and normalizes neighborhoods/boroughs into searchable metro locations (e.g., `Brooklyn, NY 11201` → `New York, NY`).
 - **Work Mode & Strict USA-Only Remote Filtering**: Toggle between `All`, `Remote Only`, and `On-site / Hybrid`. On-site/Hybrid skips remote-only boards, while Remote Only enforces a strict USA allowlist (excluding `Worldwide`, `Anywhere`, `LATAM`, `EMEA`, `APAC`, and non-US regions when searching from the US).
 - **Local Skill Ranking & Feed Polish**: Ranks results locally against your saved `profile.skills`, applies Levenshtein typo tolerance on role/keyword tokens, deduplicates listings across all sources by normalized company and title, and shows both calendar date and relative age (or `Date unlisted`).
 - **Synced ATS Quick-Search**: One-click Google search links for **Greenhouse**, **Lever**, **Ashby**, and **Workday**, automatically synced with your selected role, location, experience level, and work mode.
@@ -49,8 +51,8 @@ A full-stack, local-first web application for discovering tech roles, tracking i
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/yuss93/applyflow.git
+   cd applyflow
    ```
 
 2. **Install dependencies**
