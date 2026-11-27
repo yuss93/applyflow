@@ -1,6 +1,6 @@
 # ApplyFlow — AI Job Application Tracker & Resume Tailor
 
-**Live Demo:** [[https://YOUR-NEW-URL.ai.studio](https://YOUR-NEW-URL.ai.studio)](https://applyflow-app.ai.studio/)
+**Live Demo:** (https://applyflow-app.ai.studio/)
 
 A full-stack, local-first web application for discovering tech roles, tracking internship and full-time applications, catching duplicate submissions and red flags, and generating tailored 1-page PDF resumes matched against your profile.
 
